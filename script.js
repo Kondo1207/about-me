@@ -1,3 +1,3 @@
 function greeting() {
-    alert("こんにちは！");
+    alert("ちんこ！");
 }
